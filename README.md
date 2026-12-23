@@ -4,7 +4,7 @@ My osu! skin and the OBS overlays I use for my videos. Everything is free to use
 
 YouTube: [@jasqwerosu](https://www.youtube.com/@jasqwerosu)
 
-## Skin: Jasqwer Neon City v2
+## Skin: Jasqwer Neon City v2.1
 
 A neon city version of the BTMC Freedom Dive skin, for osu! stable, with a little sign robot instead of the planet.
 
@@ -15,9 +15,9 @@ A neon city version of the BTMC Freedom Dive skin, for osu! stable, with a littl
 
 **Install**
 
-1. Download [Jasqwer Neon City v2.osk](skin/Jasqwer%20Neon%20City%20v2.osk) (click the file, then the download button).
+1. Download [Jasqwer Neon City v2.1.osk](skin/Jasqwer%20Neon%20City%20v2.1.osk) (click the file, then the download button).
 2. Double-click it.
-3. In osu!, go to Options, Skin, and pick **Jasqwer Neon City v2**.
+3. In osu!, go to Options, Skin, and pick **Jasqwer Neon City v2.1**.
 
 The skin's own main menu background only shows with osu!supporter.
 
