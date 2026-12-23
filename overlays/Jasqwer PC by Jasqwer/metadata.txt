@@ -1,0 +1,7 @@
+Usecase: obs-overlay
+Name: Jasqwer PC
+Author: Jasqwer
+Version: 1.6
+CompatibleWith: tosu
+Resolution: 1920x1080
+authorLinks: https://www.youtube.com/@jasqwerosu

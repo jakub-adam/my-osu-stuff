@@ -1,0 +1,10 @@
+[
+  {
+    "uniqueID": "showCam",
+    "type": "checkbox",
+    "title": "Hand cam window",
+    "description": "Turn off to use the layout without the hand cam",
+    "options": "",
+    "value": true
+  }
+]

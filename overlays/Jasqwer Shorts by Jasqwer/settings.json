@@ -1,0 +1,34 @@
+[
+  {
+    "uniqueID": "line1",
+    "type": "text",
+    "title": "Title, white line",
+    "description": "Leave empty to add the title later when editing",
+    "options": "",
+    "value": ""
+  },
+  {
+    "uniqueID": "line2",
+    "type": "text",
+    "title": "Title, red line",
+    "description": "",
+    "options": "",
+    "value": ""
+  },
+  {
+    "uniqueID": "showCam",
+    "type": "checkbox",
+    "title": "Hand cam window",
+    "description": "Turn off to use the layout without the hand cam",
+    "options": "",
+    "value": true
+  },
+  {
+    "uniqueID": "placeholder",
+    "type": "checkbox",
+    "title": "Show where the title goes",
+    "description": "Only for setting up. It gets recorded, so turn it off before you play",
+    "options": "",
+    "value": false
+  }
+]
